@@ -5,7 +5,7 @@ Article about it (in russian): https://geektimes.ru/post/275442/
 
 It's construction is similar to Neato lidar or RPlidar.
 
-This lidar (scanning laser rangefinder) is using triangulation method to measure distance to objects.
+This lidar is using triangulation method to measure distance to objects.
 Some more information about this method: https://sites.google.com/site/todddanko/home/webcam_laser_ranger
 
 Lidar consist of two main parts: scanning head and base.
