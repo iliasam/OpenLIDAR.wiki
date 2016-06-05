@@ -5,7 +5,7 @@ Yes, it is possible to use rotating mirror to scan space. But most of all triang
 ## 2. There are a lot of cheap CCD sensors from scanners or barcode readers. Can we use some of them?
 No. All that sensors are big (so the big lens needed), low sensitive, have low readout speed (< 5 MHz). Also, CCD sensors are difficult to control - they need high voltages and two-phase clock signal.
 ### 2.1 What is "big" sensor?
-This is the sensor, whose length is bigger, than image produced by lens. Most of M12 lens are designed for usage with 1/3" and 1/4" sensors, so the image is less than 10 mm. Also, big sensor can not be installed inside usual M12 lens holder.
+This is the sensor, whose length is bigger, than image produced by lens. Most of M12 lens are designed for usage with 1/3" and 1/4" sensors, so the image diameter is less than 10 mm. Also, big sensor can not be installed inside usual M12 lens holder.
 
 ## 3. Is it possible to use Sharp distance sensor in scanning rangefinder?
 Yes, but the measurement speed of most Sharp sensors is very low (< 100 Hz), so scanning speed would be very low too.
