@@ -1,9 +1,9 @@
-Welcome to the DIY_laser_lidar wiki!
+Welcome to the OpenLIDAR!
 This is simple enough DIY scanning laser rangefinder.
 
 Article about it (in russian): https://geektimes.ru/post/275442/
 
-This lidar construction is similar to Neato lidar or RPlidar.
+Construction of this lidar is similar to Neato lidar or RPlidar.
 
 This lidar is using triangulation method to measure distance to objects.
 Some more information about this method: https://sites.google.com/site/todddanko/home/webcam_laser_ranger
