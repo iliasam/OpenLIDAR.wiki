@@ -1,4 +1,4 @@
-Welcome to the OpenLIDAR!
+Welcome to the OpenLIDAR wiki!
 This is simple enough DIY scanning laser rangefinder.
 
 Article about it (in russian): https://geektimes.ru/post/275442/
