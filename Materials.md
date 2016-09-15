@@ -25,6 +25,14 @@ I will publish PCB BOM later.
 
 * Plastic base plate - 5 mm thick. It has big 2 holes for motor and bearing, 4 holes for "legs", 3 holes for holding bearing. This part can be made with 3D printer or CNC. See [3D models] (https://github.com/iliasam/OpenSimpleLIDAR/tree/master/3D_models) link.
 
-* Ball Bearing. 
+* Ball bearing -  6806ZZ. This bearing connect base and scanning head.
 
-Coming soon!
+* Motor - used to rotate scanning head. This is simple 3V DC motor  - 24mm diameter.
+
+* Encoder - reflection type optical pair with NPN phototransistor, placed on tiny PCB. I take it from broken printer.
+
+* PCB. This one contains linear voltage regulator for motor, and connections for slip ring, encoder, power wires and UART wires.
+
+* Screws, melallic "legs", metallic plate used to attach motor to base plate.
+
+This page is not complete yet.
