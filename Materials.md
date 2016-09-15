@@ -22,4 +22,9 @@ I will publish PCB BOM later.
 ***
 
 ### Base
+
+* Plastic base plate - 5 mm thick. It has big 2 holes for motor and bearing, 4 holes for "legs", 3 holes for holding bearing. This part can be made with 3D printer or CNC. See [3D models] (https://github.com/iliasam/OpenSimpleLIDAR/tree/master/3D_models) link.
+
+* Ball Bearing. 
+
 Coming soon!
