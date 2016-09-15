@@ -12,4 +12,5 @@ Yes, but the measurement speed of most Sharp sensors is very low (< 100 Hz), so 
 
 ## 4. Is it possible to use matrix image sensor and "line" laser to get 3D scanner?
 Yes, it is possible, but the scanning speed will be very low. That's because of low speed of matrix image sensors (<200 FPS). Linear sensor can be much faster - more than 2000 readings/sec.
-Also, the dataflow from matrix will be very big, so it would be need FPGA to process data.
+* Also, the dataflow from matrix will be very big, so it would be need FPGA to process data.
+* Also, brightness of "line" laser is less then brightness "dot" laser.
