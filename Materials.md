@@ -15,7 +15,7 @@ I will publish PCB BOM later.
 
 * Slip ring module is placed inside a hole in "disc". My module has 6 electric lines. I buy it at Aliexpress. It's parameters: 12.5mm 300Rpm, diameter - 24mm, length - 15mm. Price: $7.5.
 
-* Paper encoder disc. It's printed at laser printer and glued to plastic "disc" to it's bottom. This encoder disc has X white sectors and Y black sectors.
+* Paper encoder disc. It's printed at laser printer and glued to plastic "disc" to it's bottom. This encoder disc has 15 white sectors and 15 black sectors, but one white sector particle repainted to black - it is zero mark.
 
 * Screws, metallic plate to hold laser module, 3 small metallic plates to hold slip ring inside "disc".
 
@@ -33,6 +33,6 @@ I will publish PCB BOM later.
 
 * PCB. This one contains linear voltage regulator for motor, and connections for slip ring, encoder, power wires and UART wires.
 
-* Screws, melallic "legs", metallic plate used to attach motor to base plate.
+* Screws, metallic "legs", metallic plate used to attach motor to base plate.
 
 This page is not complete yet.
